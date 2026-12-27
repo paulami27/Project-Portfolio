@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+  </head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+    }
+
+    /* Header */
+    header {
+      background-color: #3e3480;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #333;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      letter-spacing: 2px;
+    }
+    nav a:hover {
+      color: #d47543;
+    }
+
+    /* Class selector */
+    section {
+      background-color: white;
+      margin: 20px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+
+    /* ID selector */
+    #about {
+      text-align: center;
+    }
+
+    #about img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+    }
+
+    #myskills {
+      margin-left: 40px;
+    }
+    /* Li Hover */
+
+    .arrow::before {
+      content: "➜";
+      margin-right: 10px;
+      color: rgb(96, 96, 200);
+    }
+    li {
+      list-style: none;
+      padding: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    li:hover {
+      color: #d47543;
+      transform: translateX(10px);
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: rgb(75, 63, 142);
+      color: white;
+    }
+
+    /*FORM*/
+
+    #submit {
+      background-color: #c06a2d;
+      padding: 12px;
+      color: #fcf9f9;
+      border-radius: 7px;
+      border: none;
+    }
+    #submit:hover {
+      background-color: #cf8f6c;
+    }
+    /*DropDown*/
+
+    #enquiry {
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    /*Submit Button*/
+
+    #submit {
+      background-color: #c06a2d;
+      color: white;
+      border: none;
+    }
+
+    #submit:hover {
+      background-color: #cf8f6c;
+    }
+
+    /*Footer */
+
+    footer {
+      background-color: #302f2f;
+      text-align: center;
+      padding: 9px;
+      color: #ccc;
+    }
+
+    /* Mobile screen */
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px;
+      }
+
+      section {
+        margin: 10px;
+        padding: 15px;
+      }
+
+      table {
+        font-size: 12px;
+      }
+    }
+  </style>
+  <body>
+    <!--HEADER-->
+    <header>
+      <h1>My Portfolio</h1>
+    </header>
+
+    <!--Navigation-->
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!--ABOUT-->
+
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="\Avatar de Marca.jpg" alt="My profile image" />
+      <p>
+        Hello! My name is Paulami. I have completed my BCA and MCA. I am
+        interested in web development. I enjoy learning new technologies. My
+        goal is to become a web developer.
+      </p>
+    </section>
+
+    <!--SKILLS-->
+
+    <section id="skills">
+      <h2 id="myskills">My Skills</h2>
+
+      <ul>
+        <li class="arrow">HTML</li>
+        <li class="arrow">CSS</li>
+        <li class="arrow">JavaScript</li>
+        <li class="arrow">Bootstrap</li>
+        <li class="arrow">React JS</li>
+      </ul>
+    </section>
+
+    <!--EDUCATION-->
+
+    <section id="education">
+      <h2>My Education</h2>
+      <table>
+        <tr>
+          <th>Course</th>
+          <th>Institute</th>
+          <th>Year</th>
+        </tr>
+
+        <tr>
+          <td>BCA</td>
+          <td>Dinabandhu Anderews Institue and Technologies</td>
+          <td>2020</td>
+        </tr>
+
+        <tr>
+          <td>MCA</td>
+          <td>Netaji Subhas Engineering College</td>
+          <td>2024</td>
+        </tr>
+
+        <tr>
+          <td>Full Stack</td>
+          <td>Innotech Eduhub</td>
+          <td>2026</td>
+        </tr>
+      </table>
+    </section>
+
+    <!--Contact-->
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <form id="myform">
+        <div class="mb-3">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="name" class="form-control" id="name" required />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control" id="email" required />
+        </div>
+
+        <div class="mb-3">
+          <label for="">Prefered Contact Method :</label><br />
+          <input
+            type="radio"
+            id="email"
+            name="phone_contact"
+            value="Email"
+            required
+          />
+          <label for="email">Email</label>
+
+          <input
+            type="radio"
+            id="whatsapp"
+            name="phone_contact"
+            value="whatsapp"
+          />
+          <label for="whatsapp">Whatsapp</label>
+        </div>
+
+        <div class="mb-3">
+          Contact For Reason:<br />
+
+          <select id="enquiry">
+            <option value="">Contact For Reason</option>
+            <option value="collaboration">Collaboration</option>
+            <option value="project-enquiry">Project Enquiry</option>
+            <option value="part-time">Part-Time</option>
+          </select>
+        </div>
+
+        <button type="submit" id="submit">Submit</button>
+
+        <p id="result"></p>
+      </form>
+    </section>
+
+    <!--FOOTER-->
+
+    <footer>
+      <p>Copyright© My Portfolio</p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      const form = document.getElementById("myform");
+
+      let result = document.getElementById("result");
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        let name = document.getElementById("name").value.trim();
+        let email = document.getElementById("email").value.trim();
+
+        if (name == "" || email == "") {
+          result.innerHTML = "Please fill this field";
+        } else {
+          result.innerHTML = "Thank you for submitted!";
+          form.reset();
+        }
+      });
+    </script>
+  </body>
+</html>
